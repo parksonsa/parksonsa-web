@@ -551,6 +551,25 @@
   ]
  },
  {
+  "kind": "진단비",
+  "title": "위 고등급 이형성 → 제자리암 진단비 (D00.2)",
+  "amount": 9082366,
+  "amount_note": "보험사 2곳 합산",
+  "context": "조직검사 'Epithelial dysplasia, high grade' · 진단 후 3년이 지나 소멸시효가 경과한 상태에서 청구 · 보험사 2곳 진단·수술·입원 급부 지급",
+  "docs": [
+   {
+    "img": "hgd-a.jpg",
+    "label": "A사 지급 안내",
+    "fit": "bottom"
+   },
+   {
+    "img": "hgd-b.jpg",
+    "label": "B사 보상처리 결과",
+    "fit": "bottom"
+   }
+  ]
+ },
+ {
   "kind": "후유장해",
   "title": "재해장해 15% (흉터·반흔)",
   "amount": 6750000,
